@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse | صحة مواقع عامر كريم</title>
+<meta name="description" content="لوحة تتابع صحة كل مواقع ومشاريع عامر كريم: شغال ولا لا، سرعة، صور وملفات مكسورة.">
+<meta name="theme-color" content="#0b1d26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1d26'/%3E%3Cpath d='M3 17h7l3-9 5 17 3-8h8' fill='none' stroke='%2334d399' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M3 17h7l3-9 5 17 3-8h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pulse</span></div>
+  <a class="back" href="https://eng-amer-karim.vercel.app/">← موقع بشمهندس عامر كريم</a>
+</header>
+<main>
+  <section class="hero">
+    <h1>صحة المنظومة</h1>
+    <p id="stamp" class="muted" aria-live="polite">بحمّل آخر فحص…</p>
+    <div id="cards" class="cards" aria-label="ملخص"></div>
+  </section>
+  <section>
+    <h2>آخر التغييرات</h2>
+    <ul id="changes" class="changes"></ul>
+  </section>
+  <section>
+    <h2>الاتجاه</h2>
+    <p class="muted small">عدد المواقع السليمة في كل فحص.</p>
+    <svg id="trend" class="trend" viewBox="0 0 600 120" role="img" aria-label="رسم الاتجاه"></svg>
+  </section>
+  <section>
+    <h2>كل المواقع</h2>
+    <div class="tools">
+      <label class="vh" for="q">ابحث</label><input id="q" type="search" placeholder="ابحث باسم الموقع…" autocomplete="off">
+      <div id="filters" class="filters" role="group" aria-label="الحالة"></div>
+    </div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>الموقع</th><th>الحالة</th><th>الاستجابة</th><th>ملاحظات</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <p id="none" class="muted" hidden>مفيش نتيجة.</p>
+  </section>
+</main>
+<footer><p class="muted small">البيانات من ملف <a href="data/status.json">data/status.json</a>. الفحص للقراءة فقط: طلب GET واحد لكل موقع وفحص الصور والملفات المحلية.</p></footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

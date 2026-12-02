@@ -1,0 +1,12 @@
+{
+  "name": "pulse",
+  "version": "1.0.0",
+  "description": "Health monitor for a personal web ecosystem. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/run.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

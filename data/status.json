@@ -1,0 +1,1543 @@
+{
+ "generatedAt": "2026-12-02T22:25:10.525Z",
+ "registry": "https://eng-amer-karim.vercel.app/eco/ecosystem.json",
+ "summary": {
+  "total": 80,
+  "ok": 79,
+  "slow": 0,
+  "degraded": 1,
+  "down": 0,
+  "p50": 123,
+  "p95": 315
+ },
+ "changes": [
+  {
+   "repo": "AC-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Acid-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "AMER-KARIM",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Animated-Login-Form",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "arabic-text-scene",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Atom-Orbitals",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Bezier-Easing-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Body-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "cairo-sunrise-study",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "chem-quiz-lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Chladni-Plate",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Circuit-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Clock-3D",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Cloth-Simulation",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Codewithayansh-Rebuilds",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Days-Together-Counter",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "DevDeck",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "DNA-Helix",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Double-Pendulum",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Effects-3D-Studio",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Electrochemistry-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Electronics-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Endless-Labs",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Equilibrium-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Flow-Field-Studio",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Flower-Animation",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "for-mariam-m4t8w3",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "for-mariam-q7k2x9",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Fourier-Sketch",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Fractal-Explorer",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Glass-Studio",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Glowing-Flower",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Golden-Rose-Spiral",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Gravity-Sandbox",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Heart-Rain",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Heart-Star-Pattern",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Heart-Text-Plotter",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Induction-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Kasper-Template",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Kepler-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Knot-Explorer",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Laser-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "last-minute-pov",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Leon-Template",
+   "from": null,
+   "to": "degraded"
+  },
+  {
+   "repo": "Liquid-Button",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Loader-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Login-Form-Animation",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Magnet-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Maze-3D",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Molecular-Geometry",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Moon-Phase-Anniversary",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Morse-Heartbeat",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Murmuration",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Neon-Heart",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "orange-skies-study",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Orbit-Solar-System",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Orrery-3D",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "particle-text-lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Particle-Text-Morph",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Photoelectric-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Pisano-Love-Loop",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "pov-studio",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Prime-Spiral-Explorer",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Procedural-Terrain",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Projectile-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Quiz-App",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Radium-Analog-Clock",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Rail-Fence-Love-Notes",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Ripple-Tank",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Scorpion-Cursor",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Secret-Letters-Cipher",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "selfie-frame",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Spectra-Lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Stable-Hearts-Matcher",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "terminal-typing-lab",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Tesseract-4D",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Time-Capsule-Letter",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Two-Hearts-Affine-Cipher",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "Valentine-Yes-No",
+   "from": null,
+   "to": "ok"
+  },
+  {
+   "repo": "World-Explorer",
+   "from": null,
+   "to": "ok"
+  }
+ ],
+ "results": [
+  {
+   "repo": "AC-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/AC-Lab/",
+   "checkedAt": "2026-12-02T22:25:07.531Z",
+   "status": 200,
+   "ms": 150,
+   "title": "AC LAB — RLC circuits, reactance and resonance in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Acid-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Acid-Lab/",
+   "checkedAt": "2026-12-02T22:25:07.532Z",
+   "status": 200,
+   "ms": 136,
+   "title": "ACID LAB — virtual titration, pH and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "AMER-KARIM",
+   "category": "Hub / portfolio / tool",
+   "url": "https://amerkarim114-hab.github.io/AMER-KARIM/",
+   "checkedAt": "2026-12-02T22:25:07.533Z",
+   "status": 200,
+   "ms": 396,
+   "title": "AMER KARIM — Personal Digital Ecosystem",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Animated-Login-Form",
+   "category": "UI experiment",
+   "url": "https://animated-login-form-gamma.vercel.app",
+   "checkedAt": "2026-12-02T22:25:07.534Z",
+   "status": 200,
+   "ms": 236,
+   "title": "Animated Login Form | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "arabic-text-scene",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/arabic-text-scene/",
+   "checkedAt": "2026-12-02T22:25:07.535Z",
+   "status": 200,
+   "ms": 161,
+   "title": "نص على منظر - صفحة عربية",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Atom-Orbitals",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Atom-Orbitals/",
+   "checkedAt": "2026-12-02T22:25:07.535Z",
+   "status": 200,
+   "ms": 138,
+   "title": "ATOM — hydrogen orbitals in 3D, energy levels and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Bezier-Easing-Lab",
+   "category": "Math / simulation tool",
+   "url": "https://bezier-easing-lab.vercel.app",
+   "checkedAt": "2026-12-02T22:25:07.676Z",
+   "status": 200,
+   "ms": 64,
+   "title": "Bezier Easing Lab | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Body-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Body-Lab/",
+   "checkedAt": "2026-12-02T22:25:07.684Z",
+   "status": 200,
+   "ms": 125,
+   "title": "BODY LAB — skeleton, organs and body numbers · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "cairo-sunrise-study",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/cairo-sunrise-study/",
+   "checkedAt": "2026-12-02T22:25:07.687Z",
+   "status": 200,
+   "ms": 107,
+   "title": "Cairo Sunrise - AI Video Study",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "chem-quiz-lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/chem-quiz-lab/",
+   "checkedAt": "2026-12-02T22:25:07.696Z",
+   "status": 200,
+   "ms": 122,
+   "title": "معمل الكيمياء — كويز الثانوية العامة",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Chladni-Plate",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Chladni-Plate/",
+   "checkedAt": "2026-12-02T22:25:07.741Z",
+   "status": 200,
+   "ms": 242,
+   "title": "WAVE — Chladni figures, plate frequency and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Circuit-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Circuit-Lab/",
+   "checkedAt": "2026-12-02T22:25:07.770Z",
+   "status": 200,
+   "ms": 178,
+   "title": "CIRCUIT LAB — Ohm's law, series and parallel in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Clock-3D",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/Clock-3D/",
+   "checkedAt": "2026-12-02T22:25:07.795Z",
+   "status": 200,
+   "ms": 107,
+   "title": "CLOCK — a 3D escapement you can wind · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Cloth-Simulation",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Cloth-Simulation/",
+   "checkedAt": "2026-12-02T22:25:07.812Z",
+   "status": 200,
+   "ms": 119,
+   "title": "DRAPE — cloth simulation in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Codewithayansh-Rebuilds",
+   "category": "Template / rebuild",
+   "url": "https://codewithayansh-rebuilds.vercel.app",
+   "checkedAt": "2026-12-02T22:25:07.819Z",
+   "status": 200,
+   "ms": 214,
+   "title": "Eng. Amer Karim | بشمهندس عامر كريم | موقع بشمهندس عامر كريم",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Days-Together-Counter",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Days-Together-Counter/",
+   "checkedAt": "2026-12-02T22:25:07.903Z",
+   "status": 200,
+   "ms": 120,
+   "title": "Days Together Counter | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "DevDeck",
+   "category": "Hub / portfolio / tool",
+   "url": "https://devdeck-amer.vercel.app",
+   "checkedAt": "2026-12-02T22:25:07.933Z",
+   "status": 200,
+   "ms": 70,
+   "title": "DevDeck - AI dev tool index by AMER KARIM",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "DNA-Helix",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/DNA-Helix/",
+   "checkedAt": "2026-12-02T22:25:07.941Z",
+   "status": 200,
+   "ms": 106,
+   "title": "HELIX — DNA in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Double-Pendulum",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Double-Pendulum/",
+   "checkedAt": "2026-12-02T22:25:07.974Z",
+   "status": 200,
+   "ms": 98,
+   "title": "CHAOS — the double pendulum · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Effects-3D-Studio",
+   "category": "UI experiment",
+   "url": "https://effects-3d-studio.vercel.app",
+   "checkedAt": "2026-12-02T22:25:07.985Z",
+   "status": 200,
+   "ms": 93,
+   "title": "3D Effects Studio | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Electrochemistry-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Electrochemistry-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.024Z",
+   "status": 200,
+   "ms": 115,
+   "title": "ELECTROCHEMISTRY LAB — galvanic cells and electrolysis in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Electronics-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Electronics-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.049Z",
+   "status": 200,
+   "ms": 170,
+   "title": "ELECTRONICS LAB — diode, transistor and logic gates in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Endless-Labs",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/Endless-Labs/",
+   "checkedAt": "2026-12-02T22:25:08.073Z",
+   "status": 200,
+   "ms": 268,
+   "title": "Endless Labs | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Equilibrium-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Equilibrium-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.079Z",
+   "status": 200,
+   "ms": 268,
+   "title": "EQUILIBRIUM LAB — chemical equilibrium and kinetics in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Flow-Field-Studio",
+   "category": "Math / simulation tool",
+   "url": "https://flow-field-studio.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.140Z",
+   "status": 200,
+   "ms": 199,
+   "title": "Flow Field Studio | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Flower-Animation",
+   "category": "UI experiment",
+   "url": "https://flower-animation-amber.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.145Z",
+   "status": 200,
+   "ms": 205,
+   "title": "Flower Animation",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "for-mariam-m4t8w3",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/for-mariam-m4t8w3/",
+   "checkedAt": "2026-12-02T22:25:08.220Z",
+   "status": 200,
+   "ms": 106,
+   "title": "For Mariam",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "for-mariam-q7k2x9",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/for-mariam-q7k2x9/",
+   "checkedAt": "2026-12-02T22:25:08.340Z",
+   "status": 200,
+   "ms": 114,
+   "title": "For Mariam",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Fourier-Sketch",
+   "category": "Math / simulation tool",
+   "url": "https://fourier-sketch-five.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.348Z",
+   "status": 200,
+   "ms": 211,
+   "title": "Fourier Sketch | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Fractal-Explorer",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Fractal-Explorer/",
+   "checkedAt": "2026-12-02T22:25:08.432Z",
+   "status": 200,
+   "ms": 113,
+   "title": "FRACTAL — 3D fractals, dimension and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Glass-Studio",
+   "category": "UI experiment",
+   "url": "https://glass-studio-one.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.435Z",
+   "status": 200,
+   "ms": 162,
+   "title": "Glass Studio | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Glowing-Flower",
+   "category": "UI experiment",
+   "url": "https://glowing-flower-green.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.438Z",
+   "status": 200,
+   "ms": 78,
+   "title": "Glowing Flower Animation | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Golden-Rose-Spiral",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Golden-Rose-Spiral/",
+   "checkedAt": "2026-12-02T22:25:08.517Z",
+   "status": 200,
+   "ms": 108,
+   "title": "Golden Rose Spiral | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Gravity-Sandbox",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Gravity-Sandbox/",
+   "checkedAt": "2026-12-02T22:25:08.548Z",
+   "status": 200,
+   "ms": 130,
+   "title": "GRAVITY — N-body sandbox, Newton gravity lab and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Heart-Rain",
+   "category": "UI experiment",
+   "url": "https://heart-rain-xi.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.559Z",
+   "status": 200,
+   "ms": 224,
+   "title": "Heart Rain | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Heart-Star-Pattern",
+   "category": "UI experiment",
+   "url": "https://heart-star-pattern.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.598Z",
+   "status": 200,
+   "ms": 64,
+   "title": "Heart Star Pattern in Python",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Heart-Text-Plotter",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Heart-Text-Plotter/",
+   "checkedAt": "2026-12-02T22:25:08.626Z",
+   "status": 200,
+   "ms": 111,
+   "title": "Heart Text Plotter | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Induction-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Induction-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.633Z",
+   "status": 200,
+   "ms": 212,
+   "title": "INDUCTION LAB — Faraday, Lenz and motional emf in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Kasper-Template",
+   "category": "Template / rebuild",
+   "url": "https://amerkarim114-hab.github.io/Kasper-Template/",
+   "checkedAt": "2026-12-02T22:25:08.680Z",
+   "status": 200,
+   "ms": 112,
+   "title": "Amer Karim | Kasper Template",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Kepler-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Kepler-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.722Z",
+   "status": 200,
+   "ms": 113,
+   "title": "KEPLER LAB: the three laws of planetary motion, simulator and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Knot-Explorer",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Knot-Explorer/",
+   "checkedAt": "2026-12-02T22:25:08.737Z",
+   "status": 200,
+   "ms": 102,
+   "title": "KNOT — torus knots, genus, crossings and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Laser-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Laser-Lab/",
+   "checkedAt": "2026-12-02T22:25:08.786Z",
+   "status": 200,
+   "ms": 123,
+   "title": "LASER LAB — population inversion, cavity and beam in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "last-minute-pov",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/last-minute-pov/",
+   "checkedAt": "2026-12-02T22:25:08.836Z",
+   "status": 200,
+   "ms": 315,
+   "title": "89:59 - a black and white POV page",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Leon-Template",
+   "category": "Template / rebuild",
+   "url": "https://amerkarim114-hab.github.io/Leon-Template/",
+   "checkedAt": "2026-12-02T22:25:08.840Z",
+   "status": 200,
+   "ms": 102,
+   "title": "Amer Karim | Minimal Agency",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [
+    "/Leon-Template/images/services-column.jpg",
+    "/Leon-Template/images/portfolio-1.webp",
+    "/Leon-Template/images/portfolio-2.webp",
+    "/Leon-Template/images/portfolio-3.jpg",
+    "/Leon-Template/images/about.jpg"
+   ],
+   "state": "degraded"
+  },
+  {
+   "repo": "Liquid-Button",
+   "category": "UI experiment",
+   "url": "https://liquid-button-woad.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.846Z",
+   "status": 200,
+   "ms": 209,
+   "title": "Liquid Button | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Loader-Lab",
+   "category": "UI experiment",
+   "url": "https://loader-lab-sable.vercel.app",
+   "checkedAt": "2026-12-02T22:25:08.912Z",
+   "status": 200,
+   "ms": 174,
+   "title": "Loader Lab | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Login-Form-Animation",
+   "category": "UI experiment",
+   "url": "https://login-form-animation-three.vercel.app",
+   "checkedAt": "2026-12-02T22:25:09.056Z",
+   "status": 200,
+   "ms": 263,
+   "title": "Login Form Animation | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Magnet-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Magnet-Lab/",
+   "checkedAt": "2026-12-02T22:25:09.087Z",
+   "status": 200,
+   "ms": 97,
+   "title": "MAGNET LAB — magnetic effects of electric current in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Maze-3D",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Maze-3D/",
+   "checkedAt": "2026-12-02T22:25:09.151Z",
+   "status": 200,
+   "ms": 145,
+   "title": "LABYRINTH — a 3D maze you can solve · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Molecular-Geometry",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Molecular-Geometry/",
+   "checkedAt": "2026-12-02T22:25:09.192Z",
+   "status": 200,
+   "ms": 109,
+   "title": "MOLECULE — real molecular geometry in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Moon-Phase-Anniversary",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/",
+   "checkedAt": "2026-12-02T22:25:09.299Z",
+   "status": 200,
+   "ms": 118,
+   "title": "Moon Phase Anniversary | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Morse-Heartbeat",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Morse-Heartbeat/",
+   "checkedAt": "2026-12-02T22:25:09.302Z",
+   "status": 200,
+   "ms": 126,
+   "title": "Morse Heartbeat | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Murmuration",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Murmuration/",
+   "checkedAt": "2026-12-02T22:25:09.320Z",
+   "status": 200,
+   "ms": 126,
+   "title": "MURMURATION — flocking in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Neon-Heart",
+   "category": "UI experiment",
+   "url": "https://neon-heart-seven.vercel.app",
+   "checkedAt": "2026-12-02T22:25:09.420Z",
+   "status": 200,
+   "ms": 194,
+   "title": "Neon Heart",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "orange-skies-study",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/orange-skies-study/",
+   "checkedAt": "2026-12-02T22:25:09.428Z",
+   "status": 200,
+   "ms": 323,
+   "title": "Orange Skies - A Generated Sky Study",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Orbit-Solar-System",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Orbit-Solar-System/",
+   "checkedAt": "2026-12-02T22:25:09.447Z",
+   "status": 200,
+   "ms": 116,
+   "title": "Orbit — Solar System Explorer",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Orrery-3D",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Orrery-3D/",
+   "checkedAt": "2026-12-02T22:25:09.654Z",
+   "status": 200,
+   "ms": 143,
+   "title": "ORRERY — the solar system, orbits and planets you can enter · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "particle-text-lab",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/particle-text-lab/",
+   "checkedAt": "2026-12-02T22:25:09.685Z",
+   "status": 200,
+   "ms": 111,
+   "title": "Particle Text Lab",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Particle-Text-Morph",
+   "category": "UI experiment",
+   "url": "https://particle-text-morph.vercel.app",
+   "checkedAt": "2026-12-02T22:25:09.751Z",
+   "status": 200,
+   "ms": 68,
+   "title": "Morphing Particles To Text",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Photoelectric-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Photoelectric-Lab/",
+   "checkedAt": "2026-12-02T22:25:09.760Z",
+   "status": 200,
+   "ms": 189,
+   "title": "PHOTOELECTRIC LAB — photons, electrons and matter waves in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Pisano-Love-Loop",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Pisano-Love-Loop/",
+   "checkedAt": "2026-12-02T22:25:09.797Z",
+   "status": 200,
+   "ms": 108,
+   "title": "Pisano Love Loop | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "pov-studio",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/pov-studio/",
+   "checkedAt": "2026-12-02T22:25:09.802Z",
+   "status": 200,
+   "ms": 111,
+   "title": "POV Studio - caption cards for short clips",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Prime-Spiral-Explorer",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/",
+   "checkedAt": "2026-12-02T22:25:09.880Z",
+   "status": 200,
+   "ms": 109,
+   "title": "Prime Spiral Explorer | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Procedural-Terrain",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Procedural-Terrain/",
+   "checkedAt": "2026-12-02T22:25:09.905Z",
+   "status": 200,
+   "ms": 353,
+   "title": "TERRAIN — procedural landscapes in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Projectile-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Projectile-Lab/",
+   "checkedAt": "2026-12-02T22:25:09.915Z",
+   "status": 200,
+   "ms": 116,
+   "title": "Projectile Lab in 6 Languages | Amer Karim",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Quiz-App",
+   "category": "Template / rebuild",
+   "url": "https://amerkarim114-hab.github.io/Quiz-App/",
+   "checkedAt": "2026-12-02T22:25:09.950Z",
+   "status": 200,
+   "ms": 112,
+   "title": "Amer Karim | Quiz App",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Radium-Analog-Clock",
+   "category": "UI experiment",
+   "url": "https://radium-analog-clock.vercel.app",
+   "checkedAt": "2026-12-02T22:25:09.990Z",
+   "status": 200,
+   "ms": 52,
+   "title": "Radium Analog Clock",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Rail-Fence-Love-Notes",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/",
+   "checkedAt": "2026-12-02T22:25:10.033Z",
+   "status": 200,
+   "ms": 138,
+   "title": "Rail Fence Love Notes | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Ripple-Tank",
+   "category": "Math / simulation tool",
+   "url": "https://ripple-tank.vercel.app",
+   "checkedAt": "2026-12-02T22:25:10.077Z",
+   "status": 200,
+   "ms": 217,
+   "title": "Ripple Tank | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Scorpion-Cursor",
+   "category": "UI experiment",
+   "url": "https://scorpion-cursor-teal.vercel.app",
+   "checkedAt": "2026-12-02T22:25:10.099Z",
+   "status": 200,
+   "ms": 199,
+   "title": "Scorpion Cursor | AMER KARIM",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Secret-Letters-Cipher",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Secret-Letters-Cipher/",
+   "checkedAt": "2026-12-02T22:25:10.172Z",
+   "status": 200,
+   "ms": 149,
+   "title": "Secret Letters Cipher | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "selfie-frame",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/selfie-frame/",
+   "checkedAt": "2026-12-02T22:25:10.199Z",
+   "status": 200,
+   "ms": 227,
+   "title": "Selfie Frame - plan a POV shot before you film it",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Spectra-Lab",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/Spectra-Lab/",
+   "checkedAt": "2026-12-02T22:25:10.259Z",
+   "status": 200,
+   "ms": 119,
+   "title": "SPECTRA LAB — hydrogen levels and spectral lines in 3D · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Stable-Hearts-Matcher",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/",
+   "checkedAt": "2026-12-02T22:25:10.268Z",
+   "status": 200,
+   "ms": 124,
+   "title": "Stable Hearts Matcher | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "terminal-typing-lab",
+   "category": "UI experiment",
+   "url": "https://amerkarim114-hab.github.io/terminal-typing-lab/",
+   "checkedAt": "2026-12-02T22:25:10.295Z",
+   "status": 200,
+   "ms": 116,
+   "title": "Terminal Session",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Tesseract-4D",
+   "category": "Math / simulation tool",
+   "url": "https://amerkarim114-hab.github.io/Tesseract-4D/",
+   "checkedAt": "2026-12-02T22:25:10.299Z",
+   "status": 200,
+   "ms": 114,
+   "title": "TESSERACT — n-cubes, 4D counts and solver · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Time-Capsule-Letter",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Time-Capsule-Letter/",
+   "checkedAt": "2026-12-02T22:25:10.322Z",
+   "status": 200,
+   "ms": 123,
+   "title": "Time Capsule Letter | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Two-Hearts-Affine-Cipher",
+   "category": "Project",
+   "url": "https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/",
+   "checkedAt": "2026-12-02T22:25:10.380Z",
+   "status": 200,
+   "ms": 119,
+   "title": "Two Hearts Affine Cipher | Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "Valentine-Yes-No",
+   "category": "Project",
+   "url": "https://valentine-yes-no.vercel.app",
+   "checkedAt": "2026-12-02T22:25:10.393Z",
+   "status": 200,
+   "ms": 50,
+   "title": "Will you be my Valentine?",
+   "viewport": true,
+   "description": false,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  },
+  {
+   "repo": "World-Explorer",
+   "category": "Educational lab",
+   "url": "https://amerkarim114-hab.github.io/World-Explorer/",
+   "checkedAt": "2026-12-02T22:25:10.412Z",
+   "status": 200,
+   "ms": 108,
+   "title": "WORLD EXPLORER — a 3D globe of every region · Amer Karim",
+   "viewport": true,
+   "description": true,
+   "hsts": true,
+   "brokenAssets": [],
+   "state": "ok"
+  }
+ ]
+}
