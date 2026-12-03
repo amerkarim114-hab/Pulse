@@ -1,0 +1,2533 @@
+{
+ "generatedAt": "2026-12-03T12:19:55.809Z",
+ "sources": {
+  "github": "users/amerkarim114-hab/repos (public only; private repos are invisible to this token: unknown)",
+  "vercel": {
+   "file": "data/vercel-projects.json",
+   "capturedAt": "2026-12-03T12:17:00Z",
+   "note": "No Vercel API token exists, so this is a dated snapshot, not a live API read. Refresh it from the dashboard or provide a read-only Vercel token (needs the owner's approval)."
+  },
+  "registry": "https://eng-amer-karim.vercel.app/eco/ecosystem.json",
+  "hubFolders": 500
+ },
+ "summary": {
+  "total": 93,
+  "withRepo": 90,
+  "withPages": 87,
+  "withVercel": 61,
+  "onBoth": 58,
+  "noLiveUrl": [
+   "amerkarim114-hab",
+   "museum-of-memories-design",
+   "museum-of-memories-f8b7c6c774"
+  ],
+  "vercelWithoutRepoMatch": [
+   "devdeck-amer",
+   "museum-of-memories-design",
+   "museum-of-memories-f8b7c6c774"
+  ],
+  "vercelNoProductionDeploy": [
+   "museum-of-memories-design",
+   "museum-of-memories-f8b7c6c774"
+  ],
+  "vercelNotGitConnected": [
+   "Acid-Lab",
+   "AC-Lab",
+   "AMER-KARIM",
+   "Amer-Karim-CV",
+   "Atom-Orbitals",
+   "Body-Lab",
+   "Chladni-Plate",
+   "Circuit-Lab",
+   "Clock-3D",
+   "Cloth-Simulation",
+   "DNA-Helix",
+   "Double-Pendulum",
+   "Electrochemistry-Lab",
+   "Electronics-Lab",
+   "Equilibrium-Lab",
+   "Fractal-Explorer",
+   "Gravity-Sandbox",
+   "Induction-Lab",
+   "Kepler-Lab",
+   "Knot-Explorer",
+   "Laser-Lab",
+   "Magnet-Lab",
+   "Maze-3D",
+   "Molecular-Geometry",
+   "Murmuration",
+   "museum-of-memories-design",
+   "museum-of-memories-f8b7c6c774",
+   "Orbit-Solar-System",
+   "Orrery-3D",
+   "Photoelectric-Lab",
+   "Procedural-Terrain",
+   "Projectile-Lab",
+   "Spectra-Lab",
+   "Study-Sprint",
+   "Tesseract-4D",
+   "World-Explorer"
+  ],
+  "notInRegistry": [
+   "amerkarim114-hab",
+   "Amer-Karim-CV",
+   "Ayah-Check",
+   "Flash-Recall",
+   "Habit-Streak",
+   "Mistake-Notebook",
+   "Pulse",
+   "Split-Bill",
+   "Study-Sprint"
+  ],
+  "missingDescription": [
+   "arabic-text-scene",
+   "cairo-sunrise-study",
+   "chem-quiz-lab",
+   "Flower-Animation",
+   "for-mariam-m4t8w3",
+   "for-mariam-q7k2x9",
+   "Heart-Star-Pattern",
+   "last-minute-pov",
+   "Neon-Heart",
+   "orange-skies-study",
+   "particle-text-lab",
+   "pov-studio",
+   "Radium-Analog-Clock",
+   "selfie-frame",
+   "terminal-typing-lab",
+   "Valentine-Yes-No"
+  ],
+  "duplicatesOfHubFolder": 55,
+  "badLinks": []
+ },
+ "checks": {
+  "https://amerkarim114-hab.github.io/Acid-Lab/": {
+   "status": 200,
+   "ms": 167,
+   "redirected": false
+  },
+  "https://acid-lab-ten.vercel.app": {
+   "status": 200,
+   "ms": 161,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/AC-Lab/": {
+   "status": 200,
+   "ms": 121,
+   "redirected": false
+  },
+  "https://ac-lab-three.vercel.app": {
+   "status": 200,
+   "ms": 147,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/AMER-KARIM/": {
+   "status": 200,
+   "ms": 232,
+   "redirected": false
+  },
+  "https://amer-karim.vercel.app": {
+   "status": 200,
+   "ms": 49,
+   "redirected": false
+  },
+  "https://amer-karim-cv.vercel.app": {
+   "status": 200,
+   "ms": 167,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Animated-Login-Form/": {
+   "status": 200,
+   "ms": 161,
+   "redirected": false
+  },
+  "https://animated-login-form-gamma.vercel.app": {
+   "status": 200,
+   "ms": 258,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/arabic-text-scene/": {
+   "status": 200,
+   "ms": 135,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Atom-Orbitals/": {
+   "status": 200,
+   "ms": 100,
+   "redirected": false
+  },
+  "https://atom-orbitals.vercel.app": {
+   "status": 200,
+   "ms": 149,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Ayah-Check/": {
+   "status": 200,
+   "ms": 100,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/": {
+   "status": 200,
+   "ms": 128,
+   "redirected": false
+  },
+  "https://bezier-easing-lab.vercel.app": {
+   "status": 200,
+   "ms": 47,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Body-Lab/": {
+   "status": 200,
+   "ms": 124,
+   "redirected": false
+  },
+  "https://body-lab-ten.vercel.app": {
+   "status": 200,
+   "ms": 189,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/cairo-sunrise-study/": {
+   "status": 200,
+   "ms": 101,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/chem-quiz-lab/": {
+   "status": 200,
+   "ms": 90,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Chladni-Plate/": {
+   "status": 200,
+   "ms": 124,
+   "redirected": false
+  },
+  "https://chladni-plate-xi.vercel.app": {
+   "status": 200,
+   "ms": 357,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Circuit-Lab/": {
+   "status": 200,
+   "ms": 196,
+   "redirected": false
+  },
+  "https://circuit-lab-rosy.vercel.app": {
+   "status": 200,
+   "ms": 250,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Clock-3D/": {
+   "status": 200,
+   "ms": 97,
+   "redirected": false
+  },
+  "https://clock-3d-nine.vercel.app": {
+   "status": 200,
+   "ms": 172,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Cloth-Simulation/": {
+   "status": 200,
+   "ms": 134,
+   "redirected": false
+  },
+  "https://cloth-simulation-blond.vercel.app": {
+   "status": 200,
+   "ms": 224,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Codewithayansh-Rebuilds/": {
+   "status": 200,
+   "ms": 129,
+   "redirected": false
+  },
+  "https://eng-amer-karim.vercel.app": {
+   "status": 200,
+   "ms": 249,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Days-Together-Counter/": {
+   "status": 200,
+   "ms": 119,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/DevDeck/": {
+   "status": 200,
+   "ms": 171,
+   "redirected": false
+  },
+  "https://devdeck-amer.vercel.app": {
+   "status": 200,
+   "ms": 46,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/DNA-Helix/": {
+   "status": 200,
+   "ms": 96,
+   "redirected": false
+  },
+  "https://dna-helix-six.vercel.app": {
+   "status": 200,
+   "ms": 219,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Double-Pendulum/": {
+   "status": 200,
+   "ms": 141,
+   "redirected": false
+  },
+  "https://double-pendulum-alpha.vercel.app": {
+   "status": 200,
+   "ms": 171,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Effects-3D-Studio/": {
+   "status": 200,
+   "ms": 118,
+   "redirected": false
+  },
+  "https://effects-3d-studio.vercel.app": {
+   "status": 200,
+   "ms": 51,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Electrochemistry-Lab/": {
+   "status": 200,
+   "ms": 111,
+   "redirected": false
+  },
+  "https://electrochemistry-lab.vercel.app": {
+   "status": 200,
+   "ms": 137,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Electronics-Lab/": {
+   "status": 200,
+   "ms": 247,
+   "redirected": false
+  },
+  "https://electronics-lab-ten.vercel.app": {
+   "status": 200,
+   "ms": 165,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Endless-Labs/": {
+   "status": 200,
+   "ms": 111,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Equilibrium-Lab/": {
+   "status": 200,
+   "ms": 103,
+   "redirected": false
+  },
+  "https://equilibrium-lab-murex.vercel.app": {
+   "status": 200,
+   "ms": 176,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Flash-Recall/": {
+   "status": 200,
+   "ms": 119,
+   "redirected": false
+  },
+  "https://flash-recall-two.vercel.app": {
+   "status": 200,
+   "ms": 234,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Flower-Animation/": {
+   "status": 200,
+   "ms": 128,
+   "redirected": false
+  },
+  "https://flower-animation-amber.vercel.app": {
+   "status": 200,
+   "ms": 47,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Flow-Field-Studio/": {
+   "status": 200,
+   "ms": 112,
+   "redirected": false
+  },
+  "https://flow-field-studio.vercel.app": {
+   "status": 200,
+   "ms": 64,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/for-mariam-m4t8w3/": {
+   "status": 200,
+   "ms": 118,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/for-mariam-q7k2x9/": {
+   "status": 200,
+   "ms": 105,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Fourier-Sketch/": {
+   "status": 200,
+   "ms": 148,
+   "redirected": false
+  },
+  "https://fourier-sketch-five.vercel.app": {
+   "status": 200,
+   "ms": 62,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Fractal-Explorer/": {
+   "status": 200,
+   "ms": 118,
+   "redirected": false
+  },
+  "https://fractal-explorer-rho.vercel.app": {
+   "status": 200,
+   "ms": 144,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Glass-Studio/": {
+   "status": 200,
+   "ms": 148,
+   "redirected": false
+  },
+  "https://glass-studio-one.vercel.app": {
+   "status": 200,
+   "ms": 167,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Glowing-Flower/": {
+   "status": 200,
+   "ms": 137,
+   "redirected": false
+  },
+  "https://glowing-flower-green.vercel.app": {
+   "status": 200,
+   "ms": 47,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Golden-Rose-Spiral/": {
+   "status": 200,
+   "ms": 119,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Gravity-Sandbox/": {
+   "status": 200,
+   "ms": 120,
+   "redirected": false
+  },
+  "https://gravity-sandbox-ochre.vercel.app": {
+   "status": 200,
+   "ms": 161,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Habit-Streak/": {
+   "status": 200,
+   "ms": 105,
+   "redirected": false
+  },
+  "https://habit-streak-blush.vercel.app": {
+   "status": 200,
+   "ms": 44,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Heart-Rain/": {
+   "status": 200,
+   "ms": 121,
+   "redirected": false
+  },
+  "https://heart-rain-xi.vercel.app": {
+   "status": 200,
+   "ms": 58,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Heart-Star-Pattern/": {
+   "status": 200,
+   "ms": 157,
+   "redirected": false
+  },
+  "https://heart-star-pattern.vercel.app": {
+   "status": 200,
+   "ms": 49,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Heart-Text-Plotter/": {
+   "status": 200,
+   "ms": 120,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Induction-Lab/": {
+   "status": 200,
+   "ms": 117,
+   "redirected": false
+  },
+  "https://induction-lab-gamma.vercel.app": {
+   "status": 200,
+   "ms": 234,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Kasper-Template/": {
+   "status": 200,
+   "ms": 111,
+   "redirected": false
+  },
+  "https://kasper-template-one-snowy.vercel.app": {
+   "status": 200,
+   "ms": 169,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Kepler-Lab/": {
+   "status": 200,
+   "ms": 116,
+   "redirected": false
+  },
+  "https://kepler-lab-five.vercel.app": {
+   "status": 200,
+   "ms": 241,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Knot-Explorer/": {
+   "status": 200,
+   "ms": 173,
+   "redirected": false
+  },
+  "https://knot-explorer.vercel.app": {
+   "status": 200,
+   "ms": 255,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Laser-Lab/": {
+   "status": 200,
+   "ms": 124,
+   "redirected": false
+  },
+  "https://laser-lab-nu.vercel.app": {
+   "status": 200,
+   "ms": 53,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/last-minute-pov/": {
+   "status": 200,
+   "ms": 110,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Leon-Template/": {
+   "status": 200,
+   "ms": 399,
+   "redirected": false
+  },
+  "https://leon-template-wine.vercel.app": {
+   "status": 200,
+   "ms": 200,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Liquid-Button/": {
+   "status": 200,
+   "ms": 123,
+   "redirected": false
+  },
+  "https://liquid-button-woad.vercel.app": {
+   "status": 200,
+   "ms": 51,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Loader-Lab/": {
+   "status": 200,
+   "ms": 175,
+   "redirected": false
+  },
+  "https://loader-lab-sable.vercel.app": {
+   "status": 200,
+   "ms": 154,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Login-Form-Animation/": {
+   "status": 200,
+   "ms": 149,
+   "redirected": false
+  },
+  "https://login-form-animation-three.vercel.app": {
+   "status": 200,
+   "ms": 50,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Magnet-Lab/": {
+   "status": 200,
+   "ms": 117,
+   "redirected": false
+  },
+  "https://magnet-lab-amber.vercel.app": {
+   "status": 200,
+   "ms": 182,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Maze-3D/": {
+   "status": 200,
+   "ms": 143,
+   "redirected": false
+  },
+  "https://maze-3d-nine.vercel.app": {
+   "status": 200,
+   "ms": 230,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Mistake-Notebook/": {
+   "status": 200,
+   "ms": 133,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Molecular-Geometry/": {
+   "status": 200,
+   "ms": 325,
+   "redirected": false
+  },
+  "https://molecular-geometry-mu.vercel.app": {
+   "status": 200,
+   "ms": 183,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/": {
+   "status": 200,
+   "ms": 95,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Morse-Heartbeat/": {
+   "status": 200,
+   "ms": 112,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Murmuration/": {
+   "status": 200,
+   "ms": 137,
+   "redirected": false
+  },
+  "https://murmuration-kohl.vercel.app": {
+   "status": 200,
+   "ms": 254,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Neon-Heart/": {
+   "status": 200,
+   "ms": 281,
+   "redirected": false
+  },
+  "https://neon-heart-seven.vercel.app": {
+   "status": 200,
+   "ms": 208,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/orange-skies-study/": {
+   "status": 200,
+   "ms": 169,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Orbit-Solar-System/": {
+   "status": 200,
+   "ms": 109,
+   "redirected": false
+  },
+  "https://orbit-solar-system-phi.vercel.app": {
+   "status": 200,
+   "ms": 230,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Orrery-3D/": {
+   "status": 200,
+   "ms": 99,
+   "redirected": false
+  },
+  "https://orrery-3d-phi.vercel.app": {
+   "status": 200,
+   "ms": 191,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/particle-text-lab/": {
+   "status": 200,
+   "ms": 97,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Particle-Text-Morph/": {
+   "status": 200,
+   "ms": 111,
+   "redirected": false
+  },
+  "https://particle-text-morph.vercel.app": {
+   "status": 200,
+   "ms": 50,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Photoelectric-Lab/": {
+   "status": 200,
+   "ms": 121,
+   "redirected": false
+  },
+  "https://photoelectric-lab-ten.vercel.app": {
+   "status": 200,
+   "ms": 195,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Pisano-Love-Loop/": {
+   "status": 200,
+   "ms": 125,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/pov-studio/": {
+   "status": 200,
+   "ms": 249,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/": {
+   "status": 200,
+   "ms": 104,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Procedural-Terrain/": {
+   "status": 200,
+   "ms": 260,
+   "redirected": false
+  },
+  "https://procedural-terrain-delta.vercel.app": {
+   "status": 200,
+   "ms": 167,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Projectile-Lab/": {
+   "status": 200,
+   "ms": 198,
+   "redirected": false
+  },
+  "https://projectile-lab-two.vercel.app": {
+   "status": 200,
+   "ms": 169,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Pulse/": {
+   "status": 200,
+   "ms": 91,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Quiz-App/": {
+   "status": 200,
+   "ms": 113,
+   "redirected": false
+  },
+  "https://quiz-app-gold-sigma-44.vercel.app": {
+   "status": 200,
+   "ms": 203,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Radium-Analog-Clock/": {
+   "status": 200,
+   "ms": 93,
+   "redirected": false
+  },
+  "https://radium-analog-clock.vercel.app": {
+   "status": 200,
+   "ms": 105,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/": {
+   "status": 200,
+   "ms": 146,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Ripple-Tank/": {
+   "status": 200,
+   "ms": 113,
+   "redirected": false
+  },
+  "https://ripple-tank.vercel.app": {
+   "status": 200,
+   "ms": 47,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Scorpion-Cursor/": {
+   "status": 200,
+   "ms": 279,
+   "redirected": false
+  },
+  "https://scorpion-cursor-teal.vercel.app": {
+   "status": 200,
+   "ms": 47,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Secret-Letters-Cipher/": {
+   "status": 200,
+   "ms": 101,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/selfie-frame/": {
+   "status": 200,
+   "ms": 108,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Spectra-Lab/": {
+   "status": 200,
+   "ms": 127,
+   "redirected": false
+  },
+  "https://spectra-lab-two.vercel.app": {
+   "status": 200,
+   "ms": 150,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Split-Bill/": {
+   "status": 200,
+   "ms": 117,
+   "redirected": false
+  },
+  "https://split-bill-eosin.vercel.app": {
+   "status": 200,
+   "ms": 54,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/": {
+   "status": 200,
+   "ms": 88,
+   "redirected": false
+  },
+  "https://study-sprint-dusky.vercel.app": {
+   "status": 200,
+   "ms": 233,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/terminal-typing-lab/": {
+   "status": 200,
+   "ms": 93,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Tesseract-4D/": {
+   "status": 200,
+   "ms": 92,
+   "redirected": false
+  },
+  "https://tesseract-4d.vercel.app": {
+   "status": 200,
+   "ms": 131,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Thanawiya-Lab/": {
+   "status": 200,
+   "ms": 315,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Time-Capsule-Letter/": {
+   "status": 200,
+   "ms": 140,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/": {
+   "status": 200,
+   "ms": 110,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/Valentine-Yes-No/": {
+   "status": 200,
+   "ms": 109,
+   "redirected": false
+  },
+  "https://valentine-yes-no.vercel.app": {
+   "status": 200,
+   "ms": 186,
+   "redirected": false
+  },
+  "https://amerkarim114-hab.github.io/World-Explorer/": {
+   "status": 200,
+   "ms": 109,
+   "redirected": false
+  },
+  "https://world-explorer-six-tawny.vercel.app": {
+   "status": 200,
+   "ms": 224,
+   "redirected": false
+  }
+ },
+ "rows": [
+  {
+   "name": "Acid-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Acid-Lab",
+   "description": "Virtual acid-base titration lab: pH, indicators, titration curve, step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T02:16:39Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Acid-Lab/",
+   "vercelUrl": "https://acid-lab-ten.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "AC-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/AC-Lab",
+   "description": "Interactive 3D AC circuits lab (RLC, reactance, impedance, resonance) with a step-by-step solver and a Python Colab notebook. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T05:57:33Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/AC-Lab/",
+   "vercelUrl": "https://ac-lab-three.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "AMER-KARIM",
+   "repoUrl": "https://github.com/amerkarim114-hab/AMER-KARIM",
+   "description": "AMER KARIM - personal digital ecosystem: engineering hub, AI lab, projects, 3D experiences and a digital library, in English and Arabic. Built with React, TypeScript, Vite, three.js, Fastify, Prisma and PostgreSQL by Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-01T19:50:05Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/AMER-KARIM/",
+   "vercelUrl": "https://amer-karim.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Hub / portfolio / tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "amerkarim114-hab",
+   "repoUrl": "https://github.com/amerkarim114-hab/amerkarim114-hab",
+   "description": "Profile README",
+   "languages": [],
+   "lastPush": "2026-12-02T08:50:56Z",
+   "archived": false,
+   "pagesUrl": null,
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Amer-Karim-CV",
+   "repoUrl": "https://github.com/amerkarim114-hab/Amer-Karim-CV",
+   "description": "CV of Amer Karim: student engineer and web builder",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-02T18:48:38Z",
+   "archived": false,
+   "pagesUrl": null,
+   "vercelUrl": "https://amer-karim-cv.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Animated-Login-Form",
+   "repoUrl": "https://github.com/amerkarim114-hab/Animated-Login-Form",
+   "description": "Animated login form pushed in by a character. Idea by Codewithayansh. Code by Amer Karim",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:50:37Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Animated-Login-Form/",
+   "vercelUrl": "https://animated-login-form-gamma.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "arabic-text-scene",
+   "repoUrl": "https://github.com/amerkarim114-hab/arabic-text-scene",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:57:51Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/arabic-text-scene/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Atom-Orbitals",
+   "repoUrl": "https://github.com/amerkarim114-hab/Atom-Orbitals",
+   "description": "Hydrogen electron orbitals as 3D point clouds sampled from the real wavefunctions: 1s, 2s, 2p, 3s, 3p, 3d and 4f. Built with JavaScript, Three.js and WebGL by Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T23:36:34Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Atom-Orbitals/",
+   "vercelUrl": "https://atom-orbitals.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Ayah-Check",
+   "repoUrl": "https://github.com/amerkarim114-hab/Ayah-Check",
+   "description": "Find which Quran verses a text quotes: surah and verse, full or partial match, diacritics-insensitive.",
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "lastPush": "2026-12-02T22:34:35Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Ayah-Check/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Bezier-Easing-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Bezier-Easing-Lab",
+   "description": "Drag a cubic-bezier curve and see the easing. Idea by CodeWithAyansh. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:40:00Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/",
+   "vercelUrl": "https://bezier-easing-lab.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Body-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Body-Lab",
+   "description": "3D human body lab: male and female skeleton with organs, heart and lung simulation, step-by-step solver and solved problems. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T03:16:42Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Body-Lab/",
+   "vercelUrl": "https://body-lab-ten.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "cairo-sunrise-study",
+   "repoUrl": "https://github.com/amerkarim114-hab/cairo-sunrise-study",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:51:27Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/cairo-sunrise-study/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "chem-quiz-lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/chem-quiz-lab",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T00:02:52Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/chem-quiz-lab/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Chladni-Plate",
+   "repoUrl": "https://github.com/amerkarim114-hab/Chladni-Plate",
+   "description": "A 3D Chladni plate: sand grains migrate to the nodal lines of a real standing-wave solution as you change the mode. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T00:09:21Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Chladni-Plate/",
+   "vercelUrl": "https://chladni-plate-xi.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Circuit-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Circuit-Lab",
+   "description": "Interactive 3D electric circuit lab: Ohm's law, series and parallel, Kirchhoff, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T04:16:42Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Circuit-Lab/",
+   "vercelUrl": "https://circuit-lab-rosy.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Clock-3D",
+   "repoUrl": "https://github.com/amerkarim114-hab/Clock-3D",
+   "description": "A working clock movement in 3D: a five-wheel gear train with real tooth counts, a Graham deadbeat escapement and a pendulum you can wind. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:56:51Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Clock-3D/",
+   "vercelUrl": "https://clock-3d-nine.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Cloth-Simulation",
+   "repoUrl": "https://github.com/amerkarim114-hab/Cloth-Simulation",
+   "description": "A cloth simulation in 3D: verlet particles, structural, shear and bend constraints, wind gusts, a sphere to drape it over, tearing, and live stretch readouts. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:57:22Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Cloth-Simulation/",
+   "vercelUrl": "https://cloth-simulation-blond.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Codewithayansh-Rebuilds",
+   "repoUrl": "https://github.com/amerkarim114-hab/Codewithayansh-Rebuilds",
+   "description": "Rebuilds of Codewithayansh reel projects. Code by Amer Karim",
+   "languages": [
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "Python"
+   ],
+   "lastPush": "2026-12-03T12:18:56Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Codewithayansh-Rebuilds/",
+   "vercelUrl": "https://eng-amer-karim.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Template / rebuild",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Days-Together-Counter",
+   "repoUrl": "https://github.com/amerkarim114-hab/Days-Together-Counter",
+   "description": "Days Together Counter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:17:12Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Days-Together-Counter/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "DevDeck",
+   "repoUrl": "https://github.com/amerkarim114-hab/DevDeck",
+   "description": "A working index of AI developer tools in Slack Marketplace: search, filter, compare, stack planner. Static site by AMER KARIM.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Python"
+   ],
+   "lastPush": "2026-11-29T19:06:24Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/DevDeck/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Hub / portfolio / tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "devdeck-amer",
+   "repoUrl": null,
+   "description": null,
+   "languages": null,
+   "lastPush": null,
+   "archived": null,
+   "pagesUrl": null,
+   "vercelUrl": "https://devdeck-amer.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "DNA-Helix",
+   "repoUrl": "https://github.com/amerkarim114-hab/DNA-Helix",
+   "description": "A DNA double helix in 3D at its real B-DNA proportions: 10.5 base pairs per turn, 3.4 A rise, 10 A radius, base pairs coloured by type, a replication fork you can open, and A-, B- and Z-DNA presets. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:58:16Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/DNA-Helix/",
+   "vercelUrl": "https://dna-helix-six.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Double-Pendulum",
+   "repoUrl": "https://github.com/amerkarim114-hab/Double-Pendulum",
+   "description": "The double pendulum in 3D, integrated live: nine copies released a thousandth of a radian apart, real equations of motion, energy drift and chaos spread readouts, glowing trails. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:57:38Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Double-Pendulum/",
+   "vercelUrl": "https://double-pendulum-alpha.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Effects-3D-Studio",
+   "repoUrl": "https://github.com/amerkarim114-hab/Effects-3D-Studio",
+   "description": "Interactive Three.js 3D particle effects studio. Idea by CodeWithAyansh. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:37:54Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Effects-3D-Studio/",
+   "vercelUrl": "https://effects-3d-studio.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Electrochemistry-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Electrochemistry-Lab",
+   "description": "3D electrochemistry lab: galvanic cells with the Nernst equation and electrolysis with Faraday's law, a step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js and Python (Colab). By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T07:52:42Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Electrochemistry-Lab/",
+   "vercelUrl": "https://electrochemistry-lab.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Electronics-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Electronics-Lab",
+   "description": "Electronics lab: PN diode, transistor and logic gates with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T07:21:50Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Electronics-Lab/",
+   "vercelUrl": "https://electronics-lab-ten.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Endless-Labs",
+   "repoUrl": "https://github.com/amerkarim114-hab/Endless-Labs",
+   "description": "35 endless HTML5 canvas simulations (JS, Python) by Amer Karim",
+   "languages": [
+    "HTML",
+    "Python"
+   ],
+   "lastPush": "2026-12-01T06:14:28Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Endless-Labs/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Equilibrium-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Equilibrium-Lab",
+   "description": "3D chemical equilibrium, dissociation and kinetics lab with a step-by-step solver and simulation. HTML, CSS, JavaScript, Three.js and Python (Colab). By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T07:41:16Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Equilibrium-Lab/",
+   "vercelUrl": "https://equilibrium-lab-murex.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Flash-Recall",
+   "repoUrl": "https://github.com/amerkarim114-hab/Flash-Recall",
+   "description": "Spaced-repetition flashcards (Leitner boxes). By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-02T22:08:19Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Flash-Recall/",
+   "vercelUrl": "https://flash-recall-two.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Flower-Animation",
+   "repoUrl": "https://github.com/amerkarim114-hab/Flower-Animation",
+   "description": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "lastPush": "2026-11-29T21:27:12Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Flower-Animation/",
+   "vercelUrl": "https://flower-animation-amber.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Flow-Field-Studio",
+   "repoUrl": "https://github.com/amerkarim114-hab/Flow-Field-Studio",
+   "description": "Thousands of particles ride a curl-noise flow you can bend. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:06:52Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Flow-Field-Studio/",
+   "vercelUrl": "https://flow-field-studio.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "for-mariam-m4t8w3",
+   "repoUrl": "https://github.com/amerkarim114-hab/for-mariam-m4t8w3",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-01T05:01:31Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/for-mariam-m4t8w3/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "for-mariam-q7k2x9",
+   "repoUrl": "https://github.com/amerkarim114-hab/for-mariam-q7k2x9",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-01T05:01:20Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/for-mariam-q7k2x9/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Fourier-Sketch",
+   "repoUrl": "https://github.com/amerkarim114-hab/Fourier-Sketch",
+   "description": "Draw any shape and a chain of spinning circles (Fourier transform) redraws it. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:06:21Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Fourier-Sketch/",
+   "vercelUrl": "https://fourier-sketch-five.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Fractal-Explorer",
+   "repoUrl": "https://github.com/amerkarim114-hab/Fractal-Explorer",
+   "description": "3D fractal explorer built with JavaScript, Three.js and WebGL. Sierpinski, Menger and IFS point clouds you can orbit, morph and inspect. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T00:41:03Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Fractal-Explorer/",
+   "vercelUrl": "https://fractal-explorer-rho.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Glass-Studio",
+   "repoUrl": "https://github.com/amerkarim114-hab/Glass-Studio",
+   "description": "Glassmorphism editor with live CSS. Idea by CodeWithAyansh. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:38:36Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Glass-Studio/",
+   "vercelUrl": "https://glass-studio-one.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Glowing-Flower",
+   "repoUrl": "https://github.com/amerkarim114-hab/Glowing-Flower",
+   "description": "Glowing flower animation. Idea by Codewithayansh. Code by Amer Karim",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:51:17Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Glowing-Flower/",
+   "vercelUrl": "https://glowing-flower-green.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Golden-Rose-Spiral",
+   "repoUrl": "https://github.com/amerkarim114-hab/Golden-Rose-Spiral",
+   "description": "Golden Rose Spiral: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:13:17Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Golden-Rose-Spiral/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Gravity-Sandbox",
+   "repoUrl": "https://github.com/amerkarim114-hab/Gravity-Sandbox",
+   "description": "A 3D N-body gravity sandbox with velocity Verlet integration: figure-eight three-body orbit, binary stars, disk galaxies and collisions. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T22:19:02Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Gravity-Sandbox/",
+   "vercelUrl": "https://gravity-sandbox-ochre.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Habit-Streak",
+   "repoUrl": "https://github.com/amerkarim114-hab/Habit-Streak",
+   "description": "Daily habit tracker with streaks and a 60-day grid. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-02T22:08:07Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Habit-Streak/",
+   "vercelUrl": "https://habit-streak-blush.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Heart-Rain",
+   "repoUrl": "https://github.com/amerkarim114-hab/Heart-Rain",
+   "description": "Romantic heart rain with your name. Idea by CodeWithAyansh. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:40:40Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Heart-Rain/",
+   "vercelUrl": "https://heart-rain-xi.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Heart-Star-Pattern",
+   "repoUrl": "https://github.com/amerkarim114-hab/Heart-Star-Pattern",
+   "description": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "Python"
+   ],
+   "lastPush": "2026-11-29T21:31:52Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Heart-Star-Pattern/",
+   "vercelUrl": "https://heart-star-pattern.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Heart-Text-Plotter",
+   "repoUrl": "https://github.com/amerkarim114-hab/Heart-Text-Plotter",
+   "description": "Heart Text Plotter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:12:43Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Heart-Text-Plotter/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Induction-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Induction-Lab",
+   "description": "Interactive 3D electromagnetic induction lab: magnet and coil, rod on rails, Faraday and Lenz with live traces, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T05:18:41Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Induction-Lab/",
+   "vercelUrl": "https://induction-lab-gamma.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Kasper-Template",
+   "repoUrl": "https://github.com/amerkarim114-hab/Kasper-Template",
+   "description": "Creative studio template by Amer Karim - hand-written HTML, CSS and JavaScript.",
+   "languages": [
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "lastPush": "2026-11-28T05:19:58Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Kasper-Template/",
+   "vercelUrl": "https://kasper-template-one-snowy.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Template / rebuild",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Kepler-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Kepler-Lab",
+   "description": "Interactive Kepler's laws lab: ellipse, equal areas, T^2=a^3, step-by-step solver and simulations. HTML, CSS, JavaScript. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T13:34:37Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Kepler-Lab/",
+   "vercelUrl": "https://kepler-lab-five.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Knot-Explorer",
+   "repoUrl": "https://github.com/amerkarim114-hab/Knot-Explorer",
+   "description": "A 3D torus-knot explorer: change the winding numbers and a real tube geometry rebuilds, with tangent colouring and a length readout. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T01:13:39Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Knot-Explorer/",
+   "vercelUrl": "https://knot-explorer.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Laser-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Laser-Lab",
+   "description": "Laser lab: population inversion, cavity and beam spreading with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T06:53:55Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Laser-Lab/",
+   "vercelUrl": "https://laser-lab-nu.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "last-minute-pov",
+   "repoUrl": "https://github.com/amerkarim114-hab/last-minute-pov",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T13:00:42Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/last-minute-pov/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Leon-Template",
+   "repoUrl": "https://github.com/amerkarim114-hab/Leon-Template",
+   "description": "Minimal agency template by Amer Karim - hand-written HTML, CSS and JavaScript.",
+   "languages": [
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "lastPush": "2026-12-02T22:20:36Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Leon-Template/",
+   "vercelUrl": "https://leon-template-wine.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Template / rebuild",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Liquid-Button",
+   "repoUrl": "https://github.com/amerkarim114-hab/Liquid-Button",
+   "description": "Glass liquid buttons. Idea by Codewithayansh. Code by Amer Karim",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:49:15Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Liquid-Button/",
+   "vercelUrl": "https://liquid-button-woad.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Loader-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Loader-Lab",
+   "description": "12 pure CSS loaders with live controls. Idea by CodeWithAyansh. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:39:19Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Loader-Lab/",
+   "vercelUrl": "https://loader-lab-sable.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Login-Form-Animation",
+   "repoUrl": "https://github.com/amerkarim114-hab/Login-Form-Animation",
+   "description": "Login form with walking character. Idea by Codewithayansh. Code by Amer Karim",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:48:33Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Login-Form-Animation/",
+   "vercelUrl": "https://login-form-animation-three.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Magnet-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Magnet-Lab",
+   "description": "Interactive 3D lab on the magnetic effects of current: solenoid field from Biot-Savart, force on a rod, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T04:52:33Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Magnet-Lab/",
+   "vercelUrl": "https://magnet-lab-amber.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Maze-3D",
+   "repoUrl": "https://github.com/amerkarim114-hab/Maze-3D",
+   "description": "A perfect maze carved by recursive backtracking and built in 3D: instanced walls, a breadth-first solve drawn as a glowing path, and a walk mode that flies you through the corridors. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T03:47:28Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Maze-3D/",
+   "vercelUrl": "https://maze-3d-nine.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Mistake-Notebook",
+   "repoUrl": "https://github.com/amerkarim114-hab/Mistake-Notebook",
+   "description": "Log study mistakes with the cause, review them with adaptive spaced repetition, see which mistakes repeat. Local only.",
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "lastPush": "2026-12-02T22:34:37Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Mistake-Notebook/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Molecular-Geometry",
+   "repoUrl": "https://github.com/amerkarim114-hab/Molecular-Geometry",
+   "description": "Six real molecules in 3D, built from measured bond lengths and angles: water, methane, ammonia, carbon dioxide, benzene and sulfur hexafluoride, with every bond angle computed from the coordinates. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:58:01Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Molecular-Geometry/",
+   "vercelUrl": "https://molecular-geometry-mu.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Moon-Phase-Anniversary",
+   "repoUrl": "https://github.com/amerkarim114-hab/Moon-Phase-Anniversary",
+   "description": "Moon Phase Anniversary: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:10:04Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Morse-Heartbeat",
+   "repoUrl": "https://github.com/amerkarim114-hab/Morse-Heartbeat",
+   "description": "Morse Heartbeat: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "C++",
+    "Java",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:10:21Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Morse-Heartbeat/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Murmuration",
+   "repoUrl": "https://github.com/amerkarim114-hab/Murmuration",
+   "description": "A 3D flocking simulation: hundreds of birds steering by separation, alignment and cohesion inside a spatial hash grid, with a hawk you can place and a live order-parameter readout. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T18:58:33Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Murmuration/",
+   "vercelUrl": "https://murmuration-kohl.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "museum-of-memories-design",
+   "repoUrl": null,
+   "description": null,
+   "languages": null,
+   "lastPush": null,
+   "archived": null,
+   "pagesUrl": null,
+   "vercelUrl": null,
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": false,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "museum-of-memories-f8b7c6c774",
+   "repoUrl": null,
+   "description": null,
+   "languages": null,
+   "lastPush": null,
+   "archived": null,
+   "pagesUrl": null,
+   "vercelUrl": null,
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": false,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Neon-Heart",
+   "repoUrl": "https://github.com/amerkarim114-hab/Neon-Heart",
+   "description": null,
+   "languages": [
+    "JavaScript",
+    "Python",
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T21:20:41Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Neon-Heart/",
+   "vercelUrl": "https://neon-heart-seven.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "orange-skies-study",
+   "repoUrl": "https://github.com/amerkarim114-hab/orange-skies-study",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:52:19Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/orange-skies-study/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Orbit-Solar-System",
+   "repoUrl": "https://github.com/amerkarim114-hab/Orbit-Solar-System",
+   "description": "Orbit - interactive solar system explorer by Amer Karim. Built with HTML, CSS and JavaScript.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T05:56:22Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Orbit-Solar-System/",
+   "vercelUrl": "https://orbit-solar-system-phi.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Orrery-3D",
+   "repoUrl": "https://github.com/amerkarim114-hab/Orrery-3D",
+   "description": "A 3D orrery from real J2000 orbital elements: eight planets on their true ellipses, Kepler solved every frame, a date you can scrub. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T22:18:44Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Orrery-3D/",
+   "vercelUrl": "https://orrery-3d-phi.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "particle-text-lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/particle-text-lab",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:45:34Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/particle-text-lab/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Particle-Text-Morph",
+   "repoUrl": "https://github.com/amerkarim114-hab/Particle-Text-Morph",
+   "description": "Three.js + GSAP particles that morph into any text. Idea by Codewithayansh. By Amer Karim.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T21:18:51Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Particle-Text-Morph/",
+   "vercelUrl": "https://particle-text-morph.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Photoelectric-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Photoelectric-Lab",
+   "description": "Interactive 3D photoelectric effect and matter waves lab (photons, Einstein's equation, threshold, de Broglie wavelength) with a step-by-step solver and a Python Colab notebook. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T06:09:34Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Photoelectric-Lab/",
+   "vercelUrl": "https://photoelectric-lab-ten.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Pisano-Love-Loop",
+   "repoUrl": "https://github.com/amerkarim114-hab/Pisano-Love-Loop",
+   "description": "Pisano Love Loop: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:13:34Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Pisano-Love-Loop/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "pov-studio",
+   "repoUrl": "https://github.com/amerkarim114-hab/pov-studio",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:55:25Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/pov-studio/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Prime-Spiral-Explorer",
+   "repoUrl": "https://github.com/amerkarim114-hab/Prime-Spiral-Explorer",
+   "description": "Endless Ulam prime spiral (JavaScript, Canvas) and a prime sieve in Python, C++, Go, Java, JS with GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Go",
+    "Java",
+    "Shell",
+    "C++",
+    "Python",
+    "JavaScript"
+   ],
+   "lastPush": "2026-12-01T06:14:10Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Procedural-Terrain",
+   "repoUrl": "https://github.com/amerkarim114-hab/Procedural-Terrain",
+   "description": "A 3D procedural landscape generator: value-noise fBm heightfields, ridged mountains, sea level and a fly-around camera, all computed in the browser. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T03:57:48Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Procedural-Terrain/",
+   "vercelUrl": "https://procedural-terrain-delta.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Projectile-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Projectile-Lab",
+   "description": "One projectile-motion model with air drag (RK4) written in Python, C++, Go, Java, JavaScript and TypeScript, with a script that checks all six agree, and an interactive web page. By Amer Karim.",
+   "languages": [
+    "HTML",
+    "Java",
+    "C++",
+    "TypeScript",
+    "Python",
+    "Go",
+    "JavaScript",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:14:44Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Projectile-Lab/",
+   "vercelUrl": "https://projectile-lab-two.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Pulse",
+   "repoUrl": "https://github.com/amerkarim114-hab/Pulse",
+   "description": "Health monitor for a personal web ecosystem: HTTP checks, history, outage log, dashboard.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "lastPush": "2026-12-03T00:39:35Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Pulse/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Quiz-App",
+   "repoUrl": "https://github.com/amerkarim114-hab/Quiz-App",
+   "description": "Quiz app by Amer Karim - pick a category, answer, get your score. Plain HTML, CSS and JavaScript.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T05:45:13Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Quiz-App/",
+   "vercelUrl": "https://quiz-app-gold-sigma-44.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Template / rebuild",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Radium-Analog-Clock",
+   "repoUrl": "https://github.com/amerkarim114-hab/Radium-Analog-Clock",
+   "description": null,
+   "languages": [
+    "JavaScript",
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T21:29:06Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Radium-Analog-Clock/",
+   "vercelUrl": "https://radium-analog-clock.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Rail-Fence-Love-Notes",
+   "repoUrl": "https://github.com/amerkarim114-hab/Rail-Fence-Love-Notes",
+   "description": "Rail Fence Love Notes: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "C++",
+    "Java",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:13:00Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Ripple-Tank",
+   "repoUrl": "https://github.com/amerkarim114-hab/Ripple-Tank",
+   "description": "Wave interference ripple tank with live frequency and period. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:07:25Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Ripple-Tank/",
+   "vercelUrl": "https://ripple-tank.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Scorpion-Cursor",
+   "repoUrl": "https://github.com/amerkarim114-hab/Scorpion-Cursor",
+   "description": "Procedural scorpion cursor. Idea by Codewithayansh. Code by Amer Karim",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T22:49:55Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Scorpion-Cursor/",
+   "vercelUrl": "https://scorpion-cursor-teal.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Secret-Letters-Cipher",
+   "repoUrl": "https://github.com/amerkarim114-hab/Secret-Letters-Cipher",
+   "description": "Romantic endless Vigenere cipher page (JavaScript, Canvas) with the cipher in Python, C++, Go, Java, JS and GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "Go",
+    "Java",
+    "C++",
+    "Python",
+    "JavaScript",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:13:53Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Secret-Letters-Cipher/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "selfie-frame",
+   "repoUrl": "https://github.com/amerkarim114-hab/selfie-frame",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T13:03:03Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/selfie-frame/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Spectra-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Spectra-Lab",
+   "description": "Hydrogen spectra lab (Bohr model, Rydberg formula) with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T06:53:20Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Spectra-Lab/",
+   "vercelUrl": "https://spectra-lab-two.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Split-Bill",
+   "repoUrl": "https://github.com/amerkarim114-hab/Split-Bill",
+   "description": "Split group expenses and see who pays whom. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-02T22:07:08Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Split-Bill/",
+   "vercelUrl": "https://split-bill-eosin.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Stable-Hearts-Matcher",
+   "repoUrl": "https://github.com/amerkarim114-hab/Stable-Hearts-Matcher",
+   "description": "Stable Hearts Matcher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "C++",
+    "Java",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:09:46Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Study-Sprint",
+   "repoUrl": "https://github.com/amerkarim114-hab/Study-Sprint",
+   "description": "Exam countdown, focus timer and formula flashcards (Arabic)",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-12-02T19:00:20Z",
+   "archived": false,
+   "pagesUrl": null,
+   "vercelUrl": "https://study-sprint-dusky.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": false,
+   "category": null,
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "terminal-typing-lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/terminal-typing-lab",
+   "description": null,
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-30T12:47:32Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/terminal-typing-lab/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "UI experiment",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Tesseract-4D",
+   "repoUrl": "https://github.com/amerkarim114-hab/Tesseract-4D",
+   "description": "A 4D polytope viewer: tesseract, 5-cell and 16-cell rotated in four dimensions and projected into 3D, with live control of each rotation plane. JavaScript, Three.js, WebGL. By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T01:45:15Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Tesseract-4D/",
+   "vercelUrl": "https://tesseract-4d.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Math / simulation tool",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "Thanawiya-Lab",
+   "repoUrl": "https://github.com/amerkarim114-hab/Thanawiya-Lab",
+   "description": "Thanawiya Lab - physics and chemistry exam practice for Egyptian Thanaweya Amma students, with worked solutions for every question. Built with HTML, CSS and JavaScript by Amer Karim.",
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "lastPush": "2026-11-28T05:50:34Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Thanawiya-Lab/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Archive candidate",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Time-Capsule-Letter",
+   "repoUrl": "https://github.com/amerkarim114-hab/Time-Capsule-Letter",
+   "description": "Time Capsule Letter: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "C++",
+    "Java",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:09:13Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Time-Capsule-Letter/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Two-Hearts-Affine-Cipher",
+   "repoUrl": "https://github.com/amerkarim114-hab/Two-Hearts-Affine-Cipher",
+   "description": "Two Hearts Affine Cipher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, by Amer Karim",
+   "languages": [
+    "HTML",
+    "C++",
+    "Java",
+    "Go",
+    "JavaScript",
+    "Python",
+    "Shell"
+   ],
+   "lastPush": "2026-12-01T06:09:29Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/",
+   "vercelUrl": null,
+   "vercelGitConnected": null,
+   "vercelProductionDeployed": null,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": false
+  },
+  {
+   "name": "Valentine-Yes-No",
+   "repoUrl": "https://github.com/amerkarim114-hab/Valentine-Yes-No",
+   "description": null,
+   "languages": [
+    "HTML",
+    "JavaScript",
+    "CSS"
+   ],
+   "lastPush": "2026-11-29T21:28:12Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/Valentine-Yes-No/",
+   "vercelUrl": "https://valentine-yes-no.vercel.app",
+   "vercelGitConnected": true,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Project",
+   "duplicatesHubFolder": true
+  },
+  {
+   "name": "World-Explorer",
+   "repoUrl": "https://github.com/amerkarim114-hab/World-Explorer",
+   "description": "3D world explorer: a globe of every region with country facts, great-circle distances, solar time and a step-by-step solver. Data from Natural Earth. HTML, CSS, JavaScript, Three.js and Python (Colab). By Amer Karim.",
+   "languages": [
+    "HTML"
+   ],
+   "lastPush": "2026-11-29T08:29:11Z",
+   "archived": false,
+   "pagesUrl": "https://amerkarim114-hab.github.io/World-Explorer/",
+   "vercelUrl": "https://world-explorer-six-tawny.vercel.app",
+   "vercelGitConnected": false,
+   "vercelProductionDeployed": true,
+   "inRegistry": true,
+   "category": "Educational lab",
+   "duplicatesHubFolder": true
+  }
+ ]
+}
