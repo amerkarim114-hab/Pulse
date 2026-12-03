@@ -1,0 +1,448 @@
+{
+ "source": "Vercel dashboard (signed-in browser, read-only), team slug amoura1",
+ "capturedAt": "2026-12-03T12:17:00Z",
+ "note": "No Vercel API token exists, so this is a dated snapshot, not a live API read. Refresh it from the dashboard or provide a read-only Vercel token (needs the owner's approval).",
+ "projects": [
+  {
+   "name": "codewithayansh-rebuilds",
+   "url": "eng-amer-karim.vercel.app",
+   "repo": "amerkarim114-hab/Codewithayansh-Rebuilds",
+   "note": null,
+   "when": "2h ago"
+  },
+  {
+   "name": "leon-template",
+   "url": "leon-template-wine.vercel.app",
+   "repo": "amerkarim114-hab/Leon-Template",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "flash-recall",
+   "url": "flash-recall-two.vercel.app",
+   "repo": "amerkarim114-hab/Flash-Recall",
+   "note": null,
+   "when": "14h ago"
+  },
+  {
+   "name": "habit-streak",
+   "url": "habit-streak-blush.vercel.app",
+   "repo": "amerkarim114-hab/Habit-Streak",
+   "note": null,
+   "when": "14h ago"
+  },
+  {
+   "name": "split-bill",
+   "url": "split-bill-eosin.vercel.app",
+   "repo": "amerkarim114-hab/Split-Bill",
+   "note": null,
+   "when": "14h ago"
+  },
+  {
+   "name": "study-sprint",
+   "url": "study-sprint-dusky.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "17h ago"
+  },
+  {
+   "name": "amer-karim-cv",
+   "url": "amer-karim-cv.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "17h ago"
+  },
+  {
+   "name": "museum-of-memories-f8b7c6c774",
+   "url": null,
+   "repo": null,
+   "note": "No Production Deployment",
+   "when": "Nov 15"
+  },
+  {
+   "name": "museum-of-memories-design",
+   "url": null,
+   "repo": null,
+   "note": "No Production Deployment",
+   "when": "Nov 15"
+  },
+  {
+   "name": "world-explorer",
+   "url": "world-explorer-six-tawny.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "ac-lab",
+   "url": "ac-lab-three.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "circuit-lab",
+   "url": "circuit-lab-rosy.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "magnet-lab",
+   "url": "magnet-lab-amber.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "induction-lab",
+   "url": "induction-lab-gamma.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "photoelectric-lab",
+   "url": "photoelectric-lab-ten.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "spectra-lab",
+   "url": "spectra-lab-two.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "laser-lab",
+   "url": "laser-lab-nu.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "electronics-lab",
+   "url": "electronics-lab-ten.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "gravity-sandbox",
+   "url": "gravity-sandbox-ochre.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "chladni-plate",
+   "url": "chladni-plate-xi.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "double-pendulum",
+   "url": "double-pendulum-alpha.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "clock-3d",
+   "url": "clock-3d-nine.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "cloth-simulation",
+   "url": "cloth-simulation-blond.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "acid-lab",
+   "url": "acid-lab-ten.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "equilibrium-lab",
+   "url": "equilibrium-lab-murex.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "electrochemistry-lab",
+   "url": "electrochemistry-lab.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "atom-orbitals",
+   "url": "atom-orbitals.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "molecular-geometry",
+   "url": "molecular-geometry-mu.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "body-lab",
+   "url": "body-lab-ten.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "dna-helix",
+   "url": "dna-helix-six.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "orrery-3d",
+   "url": "orrery-3d-phi.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "procedural-terrain",
+   "url": "procedural-terrain-delta.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "fractal-explorer",
+   "url": "fractal-explorer-rho.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "knot-explorer",
+   "url": "knot-explorer.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "tesseract-4d",
+   "url": "tesseract-4d.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "maze-3d",
+   "url": "maze-3d-nine.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "murmuration",
+   "url": "murmuration-kohl.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "orbit-solar-system",
+   "url": "orbit-solar-system-phi.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "amer-karim",
+   "url": "amer-karim.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "kepler-lab",
+   "url": "kepler-lab-five.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "Nov 29"
+  },
+  {
+   "name": "devdeck-amer",
+   "url": "devdeck-amer.vercel.app",
+   "repo": "amerkarim114-hab/DevDeck",
+   "note": null,
+   "when": "Nov 29"
+  },
+  {
+   "name": "kasper-template",
+   "url": "kasper-template-one-snowy.vercel.app",
+   "repo": "amerkarim114-hab/Kasper-Template",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "quiz-app",
+   "url": "quiz-app-gold-sigma-44.vercel.app",
+   "repo": "amerkarim114-hab/Quiz-App",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "particle-text-morph",
+   "url": "particle-text-morph.vercel.app",
+   "repo": "amerkarim114-hab/Particle-Text-Morph",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "neon-heart",
+   "url": "neon-heart-seven.vercel.app",
+   "repo": "amerkarim114-hab/Neon-Heart",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "flower-animation",
+   "url": "flower-animation-amber.vercel.app",
+   "repo": "amerkarim114-hab/Flower-Animation",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "valentine-yes-no",
+   "url": "valentine-yes-no.vercel.app",
+   "repo": "amerkarim114-hab/Valentine-Yes-No",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "radium-analog-clock",
+   "url": "radium-analog-clock.vercel.app",
+   "repo": "amerkarim114-hab/Radium-Analog-Clock",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "heart-star-pattern",
+   "url": "heart-star-pattern.vercel.app",
+   "repo": "amerkarim114-hab/Heart-Star-Pattern",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "fourier-sketch",
+   "url": "fourier-sketch-five.vercel.app",
+   "repo": "amerkarim114-hab/Fourier-Sketch",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "flow-field-studio",
+   "url": "flow-field-studio.vercel.app",
+   "repo": "amerkarim114-hab/Flow-Field-Studio",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "ripple-tank",
+   "url": "ripple-tank.vercel.app",
+   "repo": "amerkarim114-hab/Ripple-Tank",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "effects-3d-studio",
+   "url": "effects-3d-studio.vercel.app",
+   "repo": "amerkarim114-hab/Effects-3D-Studio",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "glass-studio",
+   "url": "glass-studio-one.vercel.app",
+   "repo": "amerkarim114-hab/Glass-Studio",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "loader-lab",
+   "url": "loader-lab-sable.vercel.app",
+   "repo": "amerkarim114-hab/Loader-Lab",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "bezier-easing-lab",
+   "url": "bezier-easing-lab.vercel.app",
+   "repo": "amerkarim114-hab/Bezier-Easing-Lab",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "heart-rain",
+   "url": "heart-rain-xi.vercel.app",
+   "repo": "amerkarim114-hab/Heart-Rain",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "login-form-animation",
+   "url": "login-form-animation-three.vercel.app",
+   "repo": "amerkarim114-hab/Login-Form-Animation",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "liquid-button",
+   "url": "liquid-button-woad.vercel.app",
+   "repo": "amerkarim114-hab/Liquid-Button",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "scorpion-cursor",
+   "url": "scorpion-cursor-teal.vercel.app",
+   "repo": "amerkarim114-hab/Scorpion-Cursor",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "glowing-flower",
+   "url": "glowing-flower-green.vercel.app",
+   "repo": "amerkarim114-hab/Glowing-Flower",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "animated-login-form",
+   "url": "animated-login-form-gamma.vercel.app",
+   "repo": "amerkarim114-hab/Animated-Login-Form",
+   "note": null,
+   "when": "3d ago"
+  },
+  {
+   "name": "projectile-lab",
+   "url": "projectile-lab-two.vercel.app",
+   "repo": null,
+   "note": "Connect Git Repository",
+   "when": "3d ago"
+  }
+ ]
+}
