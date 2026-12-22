@@ -67,3 +67,11 @@ test("parseRegistry accepts the hub format and skips entries without a live URL"
   assert.deepEqual(out, [{ repo: "x", category: "c", url: "https://x.example" }]);
   assert.throws(() => parseRegistry({}));
 });
+
+import { safeWebUrl } from "../src/lib.mjs";
+test("dashboard links reject unsafe protocols and credentials", () => {
+  assert.equal(safeWebUrl("javascript:alert(1)"), "#");
+  assert.equal(safeWebUrl("https://user:pass@example.com"), "#");
+  assert.equal(safeWebUrl("https://example.com"), "https://example.com/");
+  assert.equal(safeWebUrl("not a URL"), "#");
+});

@@ -1,3 +1,4 @@
+import { safeWebUrl } from "./src/lib.mjs";
 const LABEL = { ok: "سليم", slow: "بطيء", degraded: "فيه عطل", down: "واقف" };
 const $ = (id) => document.getElementById(id);
 let data = null, filter = "all", term = "";
@@ -40,7 +41,7 @@ function renderRows() {
   const t = term.trim().toLowerCase();
   const rows = data.results.filter((r) => (filter === "all" || r.state === filter) && (!t || r.repo.toLowerCase().includes(t)));
   $("rows").innerHTML = rows.map((r) =>
-    `<tr><td><a href="${esc(r.url)}" rel="noopener">${esc(r.repo)}</a><br><span class="muted small">${esc(r.category)}</span></td>` +
+    `<tr><td><a href="${esc(safeWebUrl(r.url))}" rel="noopener">${esc(r.repo)}</a><br><span class="muted small">${esc(r.category)}</span></td>` +
     `<td><span class="pill ${r.state}">${LABEL[r.state]}</span></td><td>${r.ms ?? "-"}${r.ms ? " ms" : ""}</td><td>${esc(notes(r))}</td></tr>`).join("");
   $("none").hidden = rows.length > 0;
 }

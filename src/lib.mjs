@@ -71,3 +71,11 @@ export function parseRegistry(json) {
     .filter((p) => p && p.repo && p.deployUrl)
     .map((p) => ({ repo: p.repo, category: p.category || "", url: p.deployUrl }));
 }
+
+// Only permit safe public web links in the dashboard.
+export function safeWebUrl(value) {
+  try {
+    const url = new URL(value);
+    return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password ? url.href : "#";
+  } catch { return "#"; }
+}
