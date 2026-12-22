@@ -8,7 +8,9 @@ async function timed(url, init, timeoutMs) {
   const timer = setTimeout(() => ctl.abort(), timeoutMs);
   try {
     const res = await fetch(url, { ...init, signal: ctl.signal, headers: { "user-agent": UA }, redirect: "follow" });
-    return { res, ms: Date.now() - t };
+    const html = init.method === "GET" && (res.headers.get("content-type") || "").includes("html")
+      ? (await res.text()).slice(0, 600000) : "";
+    return { res, html, ms: Date.now() - t };
   } finally {
     clearTimeout(timer);
   }
@@ -17,8 +19,7 @@ async function timed(url, init, timeoutMs) {
 export async function checkSite(site, { timeoutMs = 15000, slowMs = 2500 } = {}) {
   const out = { repo: site.repo, category: site.category, url: site.url, checkedAt: new Date().toISOString() };
   try {
-    const { res, ms } = await timed(site.url, { method: "GET" }, timeoutMs);
-    const html = (res.headers.get("content-type") || "").includes("html") ? (await res.text()).slice(0, 600000) : "";
+    const { res, ms, html } = await timed(site.url, { method: "GET" }, timeoutMs);
     const brokenAssets = [];
     for (const a of localAssets(html, res.url)) {
       try {
